@@ -1,0 +1,6 @@
+INFO: Server started
+ERROR: Database connection failed
+INFO: Request processed
+FAILED: API timeout
+CRITICAL: System crash
+INFO: Request completed
